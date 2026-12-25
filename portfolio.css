@@ -1,0 +1,134 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+nav {
+    background-color: darkcyan;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    
+}
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+    font-weight: bold;
+    
+}
+nav ul li {
+    transition: 0.4s;
+    border-radius: 5px;
+    padding: 5px;
+    cursor: pointer;
+}
+nav ul li:hover {
+    background-color: yellow;
+    color: darkcyan;
+    scale: 1.1;
+    box-shadow: 0 0 1px 1px rgb(1, 217, 206);
+    
+}
+nav ul li:active {
+    scale: 0.93;
+}
+header {
+    grid-area: h;
+}
+
+aside {
+    grid-area: s;
+    background-color: lightgoldenrodyellow;
+    padding: 20px;
+}
+main {
+    grid-area: m;
+    background-color: lightblue;
+    padding: 20px;
+}
+
+footer {
+    grid-area: f;
+    background-color: rgb(33, 33, 33);
+    color: rgb(198, 198, 198);
+    padding: 10px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.container {
+    height: 100vh;
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    grid-template-rows: auto 1fr auto;
+    grid-template-areas: 
+        "h h"
+        "s m"
+        "f f"
+    ;
+}
+
+aside h4 {
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.397);
+    margin-bottom: 25px;
+}
+
+aside ul {
+    list-style: none;
+}
+
+aside ul li {
+    border: 1px solid black;
+    padding: 2px;
+    border-radius: 5px;
+    background-color: burlywood;
+    margin-bottom: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+    width: 150px;
+
+}
+aside ul li:hover {
+    background-color: rgb(146, 119, 85);
+    color: white;
+}
+
+main h4 {
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.397);
+    margin-bottom: 25px;
+    border-bottom: 2px solid;
+    width: fit-content;
+}
+
+.projects {
+    display: flex;
+    gap: 5px;
+    flex-wrap: wrap;
+
+}
+.projects div {
+    padding: 5px 10px;
+    font-size: 20px;
+    font-weight: bold;
+    background-color: darkgoldenrod;
+    color: white;
+    border: 3px solid black;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.projects div a {
+    text-decoration: none;
+    color: white;
+}
+
+.projects div:hover {
+    background-color: rgb(216, 159, 12);
+    color: rgb(235, 213, 190);
+}
+.projects div:active {
+    scale: 0.9;
+}

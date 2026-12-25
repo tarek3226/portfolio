@@ -1,0 +1,74 @@
+* {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body {
+    background-color: bisque;
+}
+h1 {
+    text-align: center;
+    color: rgb(223, 69, 52);
+}
+
+.container {
+    background-color: lightsalmon;
+    width: fit-content;
+    margin: 30px auto;
+    padding: 3px 20px 50px 20px;
+    border-radius: 15px;
+    box-shadow: 0 0 3px 3px rgb(255, 115, 1);
+}
+h3 {
+    text-align: center;
+    background-color: lightgoldenrodyellow;
+    padding: 5px;
+    border-radius: 10px;
+    box-shadow: 0 0 3px 3px rgba(199, 123, 0, 0.443);
+}
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+label {
+    font-weight: bold;
+    background-image: linear-gradient(to right, rgb(250, 219, 13), rgba(128, 128, 128, 0));
+    width: fit-content;
+    border-radius: 3px 0 0 3px;
+    color: rgb(0, 12, 144);
+    font-size: 12px;
+    padding: 2px;
+}
+input {
+    border: none;
+    outline: none;
+    border-radius: 5px;
+    padding: 5px;
+    transition: 0.4s;
+}
+input:focus {
+    scale: 1.02;
+    box-shadow: 0 0 2px 2px rgba(0, 113, 121, 0.845);
+
+}
+
+
+button {
+    border: none;
+    background-color: rgb(255, 251, 0);
+    padding: 4px 8px;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.2s;
+    cursor: pointer;
+    margin: 10px;
+    font-size: 20px;
+}
+
+button:hover {
+    box-shadow: 0 0 3px 3px rgb(241, 85, 18);
+    background-color: rgb(254, 188, 45);
+    text-shadow: 0 1px 2px rgb(98, 98, 98);
+}
+button:active {
+    scale: 0.9;
+}
